@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "jarfileforloosess",
+  "version": "${version}",
+  "name": "JarFileForLOOSESS",
+  "description": "Test world utility client. made by 5g33",
+  "authors": [
+    "5g33"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.e.jarfileforloosess.JarFileForLoosess"
+    ]
+  },
+  "mixins": [
+    "jarfileforloosess.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
