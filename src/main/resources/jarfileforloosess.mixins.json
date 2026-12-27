@@ -6,6 +6,7 @@
   "client": [
     "BlockMixin",
     "CameraMixin",
+    "ClientCommonNetworkHandlerMixin",
     "ClientPlayNetworkHandlerMixin",
     "EntityMixin",
     "KeyboardInputMixin",
